@@ -23,7 +23,7 @@
 * ~~Low hours worked results in positive taxation~~
     * Found 12/01
     * Resolved 12/06
- ~~Employee ID increment should be changed to not cause collision when an employee is deleted and a new one added~~
+* ~~Employee ID increment should be changed to not cause collision when an employee is deleted and a new one added~~
     * Found Early november
     * Resolved 12/06
 

@@ -11,6 +11,10 @@
 * ~~Values <= 0 for hours worked, pay, and dependents results in positive taxation~~
     * Found 12/01
     * Resolved 12/04
+* ~~Low hours worked results in positive taxation~~
+    * Found 12/01
+    * Resolved 12/06
+
 
 # To-do
 * Paystub printing blurred
